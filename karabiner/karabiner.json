@@ -672,9 +672,10 @@
                                 },
                                 "to": [
                                     {
-                                        "key_code": "tab",
+                                        "key_code": "down_arrow",
                                         "modifiers": [
-                                            "control"
+                                            "command",
+                                            "option"
                                         ]
                                     }
                                 ],
@@ -699,10 +700,10 @@
                                 },
                                 "to": [
                                     {
-                                        "key_code": "tab",
+                                        "key_code": "up_arrow",
                                         "modifiers": [
-                                            "control",
-                                            "shift"
+                                            "command",
+                                            "option"
                                         ]
                                     }
                                 ],
