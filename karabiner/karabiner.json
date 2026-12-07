@@ -245,7 +245,7 @@
                         ]
                     },
                     {
-                        "description": "Open Arc by right command + a",
+                        "description": "Open Zen by right command + a",
                         "manipulators": [
                             {
                                 "from": {
@@ -255,7 +255,7 @@
                                         "optional": ["caps_lock"]
                                     }
                                 },
-                                "to": [{ "software_function": { "open_application": { "bundle_identifier": "company.thebrowser.Browser" } } }],
+                                "to": [{ "shell_command": "open -b app.zen-browser.zen && osascript -e 'tell application \"System Events\" to tell (first process whose bundle identifier is \"app.zen-browser.zen\")' -e 'set ws to (windows whose name is not \"Picture-in-Picture\")' -e 'if ws is not {} then perform action \"AXRaise\" of item 1 of ws' -e 'end tell'" }],
                                 "type": "basic"
                             }
                         ]
